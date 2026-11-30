@@ -1,0 +1,20 @@
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+# R
+.Rhistory
+.RData
+.Rproj.user/
+# Data that must not be published (licensed news text, raw downloads)
+*.PDF
+lexis_downloads/
+raw/
+data/raw_macro/
+# OS
+desktop.ini
+Thumbs.db
+.DS_Store
+# data is downloaded / built locally
+data/
+models/
